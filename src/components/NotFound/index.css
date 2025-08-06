@@ -1,0 +1,15 @@
+/* Write your CSS here */
+.page-not-found {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-lg-bg.png');
+  background-size: cover;
+  height: 100vh;
+}
+
+h1 {
+  color: white;
+  font-family: 'bree serif';
+  font-size: 45px;
+}

@@ -1,0 +1,92 @@
+.team-matches-container {
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+}
+
+.responsive-container {
+  width: 100%;
+  max-width: 1110px;
+}
+
+.back-link {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-size: 14px;
+  text-decoration: none;
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+.team-banner {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.latest-matches-heading {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.recent-matches-list {
+  list-style-type: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+/* Team specific background colors */
+.rcb {
+  background-color: #a4261d;
+}
+
+.kkr {
+  background-color: #5755a7;
+}
+
+.kxp {
+  background-color: #d91c1f;
+}
+
+.csk {
+  background-color: #f7db00;
+}
+
+.rr {
+  background-color: #da237b;
+}
+
+.mi {
+  background-color: #13418b;
+}
+
+.srh {
+  background-color: #f26d22;
+}
+
+.dc {
+  background-color: #4f5db0;
+}
+
+@media screen and (min-width: 768px) {
+  .back-link {
+    font-size: 18px;
+  }
+
+  .latest-matches-heading {
+    font-size: 24px;
+  }
+}

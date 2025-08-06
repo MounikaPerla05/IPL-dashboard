@@ -1,0 +1,66 @@
+/* TeamCard Component Styles */
+.team-link {
+  text-decoration: none;
+  width: 48%; /* Slightly less than 50% to account for margins */
+  margin: 1%; /* Small margin between cards */
+  max-width: 250px; /* Optional: Set maximum width for larger screens */
+}
+
+.team-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #ffffff33;
+  border: 1px solid #ffffff;
+  border-radius: 12px;
+  padding: 15px 10px;
+  height: 150px;
+  transition: all 0.3s ease;
+}
+
+.team-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  background-color: #ffffff44;
+}
+
+.team-logo {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.team-name {
+  color: #ffffff;
+  font-family: 'Bree Serif';
+  font-size: 16px;
+  font-weight: 500;
+  text-align: center;
+  margin: 0;
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+}
+
+/* Optional: Adjustments for larger screens */
+@media (min-width: 768px) {
+  .team-link {
+    width: 48%; /* Maintain two items per row on larger screens */
+    max-width: 300px; /* Optional: Increase max-width for larger screens */
+  }
+
+  .team-logo {
+    width: 80px;
+    height: 80px;
+  }
+
+  .team-name {
+    font-size: 18px;
+  }
+
+  .team-card {
+    height: 180px;
+    padding: 20px 10px;
+  }
+}
